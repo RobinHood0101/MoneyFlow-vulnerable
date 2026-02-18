@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+    themes: light --default, dark --prefersdark, business;
+}
+
+/*body {*/
+/*    @apply bg-slate-800 p-10 h-screen text-white; !* Tailwind-Utilities in CSS *!*/
+/*}*/
+
+.expense { color: red; }
+.income { color: green; }

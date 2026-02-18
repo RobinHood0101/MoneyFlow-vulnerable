@@ -1,0 +1,11 @@
+RewriteEngine On
+
+RewriteBase /moneyflow/
+
+# if file doesn't exists -> redirect
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# redirect other to index.php
+RewriteRule ^ index.php [L,QSA]

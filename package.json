@@ -1,0 +1,14 @@
+{
+  "scripts": {
+    "dev": "npx @tailwindcss/cli -i ./public/css/style.css -o ./public/css/output.css --watch"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.18",
+    "alpinejs": "^3.15.8",
+    "chart.js": "^4.5.1",
+    "tailwindcss": "^4.1.18"
+  },
+  "devDependencies": {
+    "daisyui": "^5.5.18"
+  }
+}
